@@ -1,1 +1,5 @@
-Welcome to the Chess_AI wiki!
+## Python
+link to [MkDocs tutorial](https://realpython.com/python-project-documentation-with-mkdocs/)
+
+## ML
+* memory learning
